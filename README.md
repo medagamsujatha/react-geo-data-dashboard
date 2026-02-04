@@ -1,6 +1,61 @@
-# Geo Data Dashboard
+Project Description:React Geo Data Dashboard is a web application built with modern React practices to visualize spatial and tabular project data in an interactive and user-friendly way. It presents project details in a sortable and filterable table alongside an interactive map powered by Leaflet. The dashboard synchronizes table rows and map markers, allowing users to easily explore location-based data. The application is optimized to handle large datasets efficiently using React hooks and local state management.
 
-A React-based dashboard for visualizing geospatial project data.
+
+Project Structure:
+```react-geo-data-dashboard/
+│
+├── public/
+│   └── index.html
+│
+├── src/
+│   ├── api/
+│   │   └── geoDataService.js        # Mock API / data fetching logic
+│   │
+│   ├── components/
+│   │   ├── DataTable/
+│   │   │   ├── DataTable.jsx        # Table UI logic
+│   │   │   └── DataTable.css
+│   │   │
+│   │   ├── MapView/
+│   │   │   ├── MapView.jsx          # Leaflet map & markers
+│   │   │   └── MapView.css
+│   │   │
+│   │   ├── Filters/
+│   │   │   ├── Filters.jsx          # Sorting & filtering UI
+│   │   │   └── Filters.css
+│   │   │
+│   │   └── Pagination/
+│   │       ├── Pagination.jsx
+│   │       └── Pagination.css
+│   │
+│   ├── hooks/
+│   │   └── useGeoData.js             # Custom hook for data handling
+│   │
+│   ├── utils/
+│   │   ├── sortUtils.js              # Sorting helper functions
+│   │   └── filterUtils.js            # Filtering helper functions
+│   │
+│   ├── pages/
+│   │   └── Dashboard.jsx             # Main dashboard container
+│   │
+│   ├── styles/
+│   │   └── global.css
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── mock-data/
+│   └── geoData.json                  # Provided mock API JSON
+│
+├── screenshots/
+│   └── dashboard.png                 # UI screenshots / recording
+│
+├── README.md                         # Project explanation & decisions
+├── package.json
+├── vite.config.js (or craco.config.js)
+└── .gitignore```
+
 
 ## Features
 
