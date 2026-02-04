@@ -87,3 +87,25 @@ Project Structure:
 
 1.  `npm install`
 2.  `npm run dev`
+🌟 Benefits of the Project
+
+Interactive Data Visualization
+Combines tabular data with a map view, making it easy to understand and analyze location-based information visually.
+
+Efficient Handling of Large Datasets
+Optimized to manage 5,000+ records smoothly using pagination, memoization, and efficient rendering techniques.
+
+Seamless Map–Table Synchronization
+Selecting a table row highlights the corresponding map marker and vice versa, improving user experience and data exploration.
+
+Clean and Scalable Architecture
+Follows a well-structured folder organization with clear separation of UI, data logic, and utilities for easy maintenance and extension.
+
+Modern React Best Practices
+Built entirely with functional components and React hooks, demonstrating up-to-date frontend development skills.
+
+Flexible UI Customization
+Supports integration with UI libraries like MUI or Ant Design, allowing consistent styling and better accessibility.
+
+Real-World Use Case Ready
+Suitable for applications such as project tracking, logistics monitoring, urban planning, and location-based analytics.
